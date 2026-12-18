@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stranger Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="logo">
+                <span class="logo-green"></span>
+                <span class="logo-pink"></span>
+            </div>
+
+            <div class="header-info">
+                <h2>Chatting with a stranger</h2>
+                <p>
+                    <span class="online-dot"></span>
+                    <span id="onlineCount">15,130</span> online
+                </p>
+            </div>
+
+            <button class="menu-btn">⋮</button>
+        </header>
+
+        <!-- Status -->
+        <div class="status-area">
+            <span class="status" id="status">Connected</span>
+            <p id="statusText">
+                You are now chatting with a stranger. Say hi!
+            </p>
+        </div>
+
+        <!-- Chat Messages -->
+        <main class="chat-messages" id="chatMessages">
+        </main>
+
+        <!-- Message Input -->
+        <footer class="chat-footer">
+
+            <button class="next-btn" id="nextBtn">
+                Next
+            </button>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type a message"
+                    autocomplete="off"
+                >
+
+                <button id="sendBtn" class="send-btn">
+                    ➤
+                </button>
+            </div>
+
+        </footer>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

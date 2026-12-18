@@ -1,0 +1,260 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #06130f;
+    font-family: Arial, sans-serif;
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.chat-container {
+    width: 100%;
+    height: 100vh;
+    padding: 25px 5%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+/* Header */
+
+.chat-header {
+    background: #14221d;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-green,
+.logo-pink {
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+}
+
+.logo-green {
+    background: #16aa80;
+}
+
+.logo-pink {
+    background: #ff5270;
+    margin-left: -12px;
+    border: 2px solid #14221d;
+}
+
+.header-info h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.header-info p {
+    color: #a5b4ae;
+    font-size: 16px;
+}
+
+.online-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #16d68c;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.menu-btn {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Status */
+
+.status-area {
+    text-align: center;
+    padding: 15px;
+}
+
+.status {
+    display: inline-block;
+    background: #103d30;
+    color: #22c895;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.status-area p {
+    color: #a4b1ac;
+    font-size: 18px;
+}
+
+/* Messages */
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 25px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message {
+    max-width: 70%;
+    padding: 13px 18px;
+    border-radius: 18px;
+    font-size: 16px;
+    line-height: 1.5;
+    word-break: break-word;
+}
+
+.message.me {
+    align-self: flex-end;
+    background: #087e61;
+    border-bottom-right-radius: 4px;
+}
+
+.message.stranger {
+    align-self: flex-start;
+    background: #1a2b24;
+    border-bottom-left-radius: 4px;
+}
+
+/* Footer */
+
+.chat-footer {
+    background: #14221d;
+    padding: 12px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.next-btn {
+    background: #f0f8f3;
+    color: #071810;
+    border: none;
+    border-radius: 40px;
+    padding: 20px 30px;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.input-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    background: #0c1914;
+    border-radius: 35px;
+    padding: 5px;
+}
+
+.input-area input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+}
+
+.input-area input::placeholder {
+    color: #78847e;
+}
+
+.send-btn {
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: #087c5e;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.chat-messages::-webkit-scrollbar {
+    width: 5px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+    background: #245344;
+    border-radius: 10px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    .chat-container {
+        padding: 12px;
+    }
+
+    .chat-header {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .header-info h2 {
+        font-size: 16px;
+    }
+
+    .header-info p {
+        font-size: 13px;
+    }
+
+    .logo-green,
+    .logo-pink {
+        width: 29px;
+        height: 29px;
+    }
+
+    .status-area p {
+        font-size: 14px;
+    }
+
+    .next-btn {
+        padding: 17px;
+        font-size: 15px;
+    }
+
+    .input-area input {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .send-btn {
+        width: 45px;
+        height: 45px;
+    }
+
+    .message {
+        max-width: 85%;
+        font-size: 14px;
+    }
+}
